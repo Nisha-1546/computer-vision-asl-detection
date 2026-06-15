@@ -1,0 +1,49 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local environment files
+.env
+.env.*
+
+# Logs and runtime output
+*.log
+logs/
+output/
+outputs/
+runs/
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Machine-learning datasets and generated model artifacts
+ml/data/
+ml/weights/*.keras
+ml/weights/*.h5
+ml/weights/*.ckpt
+ml/weights/*.tflite
+ml/weights/history.json
+
+# Keep small/static assets in weights if intentionally added
+!ml/weights/.gitkeep
+!ml/weights/white.jpg
+!ml/weights/hand_landmarker.task
